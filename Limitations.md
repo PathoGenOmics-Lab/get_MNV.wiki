@@ -1,0 +1,2 @@
+- The script currently works only with SNVs compared against a reference sequence.
+- Insertions and deletions that modify the reading frame are not supported in this version.
