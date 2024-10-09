@@ -2,3 +2,6 @@
 
 
 Welcome to the get_MNV wiki! Under construction 🚧
+
+# Installation
+https://github.com/PathoGenOmics-Lab/get_MNV/wiki/Installation
